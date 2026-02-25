@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background Video */
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 105px;
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+
+/* Logo Fix */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 90px;
+    width: auto;
+    border-radius: 8px;   /* Smooth edges */
+}
+/* Search Box */
+.search-box input {
+    width: 400px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+/* Icons Section */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.nav-icons:hover{
+    color: #00bfff;
+    transition: color 0.3s ease;
+}
+
+.nav-icons a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-link {
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.login-link i {
+  color: #ffffff;          
+  transition: color 0.3s ease;
+}
+
+.login-link:hover {
+  color: #00bfff;          
+}
+
+.login-link:hover i {
+  color: #00bfff;
+}
+
+.center-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Box */
+.forgot-box {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(8px);
+}
+
+.forgot-box h2 {
+    margin-bottom: 10px;
+}
+
+.forgot-box p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.forgot-box input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.forgot-box button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #00c6ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.forgot-box button:hover {
+    background: #0072ff;
+}
+
+.back-login {
+    margin-top: 15px;
+}
+
+.back-login a {
+    color: #00c6ff;
+    text-decoration: none;
+    font-size: 14px;
+}
